@@ -1,0 +1,1 @@
+export const RAPID_API_KEY = "99d4a24d97msh05e0f24fc12d800p1c12dfjsna5c5eea33302"
